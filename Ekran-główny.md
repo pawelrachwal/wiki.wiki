@@ -7,5 +7,9 @@ W sekcji moje samochody znajdują się dodane do aplikacji samochody. Jeżeli u�
 
 `Aktualnie nie masz samochodów do wyświetlenia. Dodaj nowy pojazd, aby móc dodawać do niego wydatki, prowadzić zaawansowane statystyki związane z wydatkami oraz sprawdzać najblisze stacje benzynowe lub warsztaty. W niektórych przypadkach do prawidłowego działania aplikacji wymagane jest połączenie z internetem oraz aktywny GPS.`
 
+
+
 Instrukcja dodawanie nowego pojazdu znajduje się TUTAJ
+
+
 Instrukcja wyświetlania listy najbliższych stacji paliw, warsztatów i myjni znajduje się TUTAJ
