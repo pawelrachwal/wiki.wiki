@@ -9,7 +9,7 @@ W sekcji moje samochody znajdują się dodane do aplikacji samochody. Jeżeli u�
 
 
 
-Instrukcja dodawania nowego pojazdu znajduje się TUTAJ
+Szczegółowa instrukcja dodawania nowego pojazdu znajduje się TUTAJ
 
 
 Instrukcja wyświetlania listy najbliższych stacji paliw, warsztatów i myjni znajduje się TUTAJ
