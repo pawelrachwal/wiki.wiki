@@ -1,8 +1,8 @@
-Po wybraniu przycisku Dodaj Pojazd zostanie wyświetlone okno wyboru marki, modelu, silnika oraz dodatkowych parametrów zależnych od rodzaju pojazdu.
+Po wybraniu przycisku Dodaj Pojazd zostanie wyświetlone okno wyboru marki, modelu, silnika oraz dodatkowych parametrów zależnych od rodzaju pojazdu.<br>
 *Wybór modelu*
-Wybranie wszystkich danych możliwe jest za pomocą listy rozwijalnej.
+Wybranie wszystkich danych możliwe jest za pomocą listy rozwijalnej.<br>
 *Lista rozwijalna modelu*
-Po wybraniu wszystkich parametrów użytkownik zostanie poproszony o uzupełnienie pól:
+Po wybraniu wszystkich parametrów użytkownik zostanie poproszony o uzupełnienie pól:<br>
 *Podsumowanie wyboru pojazdu*
 - Twoja nazwa samochodu (wybrana przez użytkownika nazwa, pod którą pojazd będzie wyświetlany w aplikacji)
 - Numer rejestracyjny
