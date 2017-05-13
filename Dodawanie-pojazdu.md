@@ -9,5 +9,5 @@ Po wybraniu wszystkich parametrów użytkownik zostanie poproszony o uzupełnien
 - Termin kolejnego badania technicznego
 - Koniec ubezpieczenia
 
-Po zatwierdzeniu wszyskich danych pojazd zostanie dodany do aplikacji.
+Po zatwierdzeniu wszyskich danych pojazd zostanie dodany do aplikacji.<br>
 Aplikacja umożliwia dodanie wielu pojazdów.
